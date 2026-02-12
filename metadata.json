@@ -1,0 +1,5 @@
+{
+  "name": "System Interface",
+  "description": "A gamified productivity dashboard inspired by the Solo Leveling System interface. Features quest tracking, status visualization, and focus timers.",
+  "requestFramePermissions": []
+}
